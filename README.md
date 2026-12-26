@@ -55,9 +55,6 @@ cd <your-project-folder>
 npm install
 npm start
 ```
-
-> **💡 Note:** If your repository has separate `frontend` and `backend` directories, run `npm install` inside each folder and configure your `.env` variables before starting.
-
 ---
 
 ## 📝 Upcoming Polish / To-Do
